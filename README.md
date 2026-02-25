@@ -10,7 +10,7 @@ Il backend della piattaforma **DevGames**, sviluppato con **Laravel 10**, si occ
 - Laravel 10.x
 - MySQL
 - Composer
-- Frontend: _link da aggiornare_ (interfaccia separata)
+- Frontend: https://github.com/matcir/DevGames-frontend
 
 ## ✅ Funzionalità principali
 
